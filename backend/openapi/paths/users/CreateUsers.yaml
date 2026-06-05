@@ -1,0 +1,17 @@
+operaionId: createUser
+tags:
+  - Users
+
+summary: Create a user
+
+requestBody:
+  required: true
+
+  content:
+    application/json:
+      schema:
+        $ref: '../../schemas/index.yaml/CreateUserRequest'
+
+responses:
+  '201':
+    description: User created successfully

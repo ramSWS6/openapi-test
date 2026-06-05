@@ -1,0 +1,2 @@
+CreateUserRequest:
+  $ref: './CreateUserRequest.yaml'
